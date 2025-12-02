@@ -8,6 +8,7 @@ export const decrement = () => ({
     type: DECREMENT,
 });
 
-export const addName = () => ({
+export const addName = (name) => ({
     type: ADD_NAME,
+    payload: name,
 });

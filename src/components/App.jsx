@@ -17,9 +17,11 @@ export default function App() {
     <div className="app2">
       <h1>BELAJAR REDUX</h1>
       <p>Count: {count}</p>
-      <p>Names: {listNames}</p>
       <button onClick={() => dispatch(increment())}>Increment</button>
       <button onClick={() => dispatch(decrement())}>Decrement</button>
+
+      <p>Names: {listNames}</p>
+      <button onClick={() => dispatch(addName("Siti"))}>Add Name</button>
     </div>
   );
 }

@@ -13,9 +13,12 @@ const counterReducer = (state = initialState, action) => {
             console.log('Initial state', initialState)
             console.log('action ', action)
             // state.names.push('Andy');
-            return { ...state, count: state.count + 1, names: [...state.names, 'Andy'] };
+            return { ...state, count: state.count + 1 };
         case DECREMENT:
             return { ...state, count: state.count - 1 };
+        case ADD_NAME:
+            console.log('action ', action)
+            return { ...state, names: [...state.names, action.payload] };
         default:
             return state;
     }
